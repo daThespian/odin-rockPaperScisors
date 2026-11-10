@@ -1,0 +1,43 @@
+Rock, Paper, Scisor UI
+
+Game display:
+A two sided section.
+Left side will be the player's options Menu.
+Right side will be computer's options display.
+Above the game-display there will be a round indicator.
+Below the game-display a game annoucements bar.
+
+Game-display window.
+    Player's side.
+    An image of the option that player's chooses.
+    3 buttons representing the options.
+    Player's name.
+    Player's own score.
+
+PC's side.
+    An image of the option shown right after the player's pick.
+    A text showing the option chosen.
+    Player's name.
+    Player's own score.
+
+Round indicator.
+    Text showing the current round.
+
+Announcements bar.
+    Text showing each player's choice indicating who beats who.
+
+Code.
+    Player's data.
+        name.
+        score.
+        choice.
+    Game data.
+        Current round.
+        Start button.
+    User input (Button picked).
+    Display img of the choice.
+    Trigger PC's random choice.
+    Display PC's img's choice.
+    Announce the round winner.
+    Increase round.
+    End: Resets name and scores.

@@ -3,10 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rock-paper-scisors-game</title>
-    <script type="module" src="./script.js"></script>
+    <title>rock-paper-scisor-game</title>
+    <script src="./script.js" type="module"></script>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    
+    <div id="header-cont" class="row-cont">
+        <div id="logo">Rock, Paper and Scisors</div>
+
+        <div id="menu" class="row-cont">
+            <div>Description</div>
+            <div>Game</div>
+            <div>About us</div>
+        </div>
+    </div>
+
+    <div id="description-cont" class="row-cont">Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem voluptas placeat et delectus porro laboriosam tempore nobis assumenda odit, velit, dignissimos ratione ipsum possimus sit? Obcaecati in officiis ab officia?</div>
+
+    <div id="game-window" class="column-cont">
+        <div class="round-display"></div>
+
+        <div class="players-info row-cont">
+            <div id="player-side" class="column-cont">
+                <div id="name-score">Player: 0</div>
+                <img id="choice-pic">
+                <div class="player-options column-cont">
+                    <button id="rockBtn">Rock</button>
+                    <button id="paperBtn">Paper</button>
+                    <button id="scisorsBtn">Scisors</button>
+                </div>
+            </div>
+            <div style="align-self: center;">Vs</div>
+            <div id="player-side" class="column-cont">
+                <div id="name-score">PC: 0</div>
+                <img id="choice-pic">
+                <div id="pc-choice">Unknown</div>
+            </div>
+        </div>
+
+        <div class="annouc-bar row-cont">
+
+        </div>
+    </div>
+
+    <div id="footer-cont" class="row-cont"></div>
 </body>
 </html>
