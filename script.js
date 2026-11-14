@@ -1,3 +1,26 @@
+const gameWindow = document.querySelector("#game-window")
+
+gameWindow.addEventListener("keydown", (ev) => {
+    let playerName = "";
+    let playerScore, pcScore = 0;
+    let pcChoice, playerChoice = undefined;
+    let round = 1;
+    const inpCont = gameWindow.querySelector(".inputCont")
+    if (ev.key === "Enter") {
+        playerName = ev.target.value
+        gameWindow.removeChild(inpCont)
+
+        const roundDisplay = gameWindow.querySelector(".round-display")
+        const annoucBar = gameWindow.querySelector(".annouc-bar");
+
+        roundDisplay.textContent = `${round} / 3`
+        roundDisplay.setAttribute("style", "text-align: center;")
+        annoucBar.textContent = "Hello World"
+        annoucBar.setAttribute("style", "text-align: center; align-self: center")
+    }
+})
+
+
 function compuChoice() {
     const options = {1: "rock", 2: "paper", 3: "scisor"};
     let compuChoice = options[Math.floor(Math.random() * 3) + 1];
@@ -5,4 +28,3 @@ function compuChoice() {
     return compuChoice
 };
 
-compuChoice()

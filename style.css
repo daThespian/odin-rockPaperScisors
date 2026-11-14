@@ -58,6 +58,13 @@ body {
   border: 1px solid black;
 }
 
+
 #player-side button {
   margin: 5px;
 }
+
+.inputCont {
+  align-self: center;
+  padding: 10px;
+}
+

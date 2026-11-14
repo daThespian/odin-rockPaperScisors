@@ -34,10 +34,17 @@ Code.
     Game data.
         Current round.
         Start button.
-    User input (Button picked).
-    Display img of the choice.
-    Trigger PC's random choice.
-    Display PC's img's choice.
-    Announce the round winner.
-    Increase round.
+    Input user name.
+    Submit.
+    Starts game.
+        Round flow.
+            User input (Button picked).
+            Display img of the choice.
+            Trigger PC's random choice.
+            Display PC's img's choice.
+            Announce the round winner.
+            Increase round.
+        If there is a winner.
+            Announce game winner.
+            Finish game.
     End: Resets name and scores.
