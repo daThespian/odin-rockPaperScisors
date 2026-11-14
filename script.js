@@ -2,7 +2,7 @@ const gameWindow = document.querySelector("#game-window")
 
 gameWindow.addEventListener("keydown", (ev) => {
     let playerName = "";
-    let playerScore, pcScore = 0;
+    let playerScore = 0, pcScore = 0;
     let pcChoice, playerChoice = undefined;
     let round = 1;
     const inpCont = gameWindow.querySelector(".inputCont")
@@ -12,6 +12,11 @@ gameWindow.addEventListener("keydown", (ev) => {
 
         const roundDisplay = gameWindow.querySelector(".round-display")
         const annoucBar = gameWindow.querySelector(".annouc-bar");
+        const playerNameTag = gameWindow.querySelector("#player-side #name-score")
+        const scndPlayerNameTag = gameWindow.querySelector("#scnd-player-side #name-score")
+
+        playerNameTag.textContent = `${playerName}: ${playerScore}`;
+        scndPlayerNameTag.textContent = `PC: ${pcScore}`;
 
         roundDisplay.textContent = `${round} / 3`
         roundDisplay.setAttribute("style", "text-align: center;")

@@ -41,7 +41,7 @@ body {
   border: 1px solid black;
 }
 
-#player-side {
+#player-side, #scnd-player-side {
   align-items: center;
   border: 1px solid black;
 }
