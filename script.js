@@ -15,8 +15,8 @@ gameWindow.addEventListener("keydown", (ev) => {
 
         roundDisplay.textContent = `${round} / 3`
         roundDisplay.setAttribute("style", "text-align: center;")
-        annoucBar.textContent = "Hello World"
-        annoucBar.setAttribute("style", "text-align: center; align-self: center")
+        annoucBar.innerHTML = "The game has started!<br>Choose Rock, Paper or Scisors"
+        annoucBar.setAttribute("style", "text-align: center; align-self: stretch")
     }
 })
 
