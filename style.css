@@ -54,7 +54,7 @@ body {
 }
 
 .round-display, .annouc-bar {
-  height: 60px;
+  min-height: 60px;
   border: 1px solid black;
 }
 
